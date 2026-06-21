@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <title>LEXUSPS · GTPS</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+    <meta name="description" content="LEXUSPS - Growtopia Private Server Terbaik. Download Host, PowerTunnel, dan Tutorial Lengkap." />
+    <meta name="keywords" content="LEXUSPS, GTPS, Growtopia Private Server, Host GTPS, PowerTunnel" />
+    <style>
+        /* ===== SEMUA CSS SAMA SEPERTI SEBELUMNYA ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        body {
+            background: #0b0e14;
+            color: #eaeef2;
+            min-height: 100vh;
+            padding: 16px;
+            display: flex;
+            justify-content: center;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards;
+        }
+        body.light {
+            background: #f0f2f5;
+            color: #1a1a2e;
+        }
+        body.light .container {
+            background: #ffffff;
+            border-color: #d1d5db;
+        }
+        body.light .card,
+        body.light .dev-section,
+        body.light .feedback-section,
+        body.light .server-status,
+        body.light .tutorial-content,
+        body.light .ip-copy,
+        body.light .btn-secondary,
+        body.light .btn-join,
+        body.light .btn-copy,
+        body.light .btn-ios,
+        body.light .form-group,
+        body.light .price-box,
+        body.light .order-card,
+        body.light .stat-card {
+            background: #f8f9fa;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .tagline,
+        body.light .breadcrumb,
+        body.light .sub,
+        body.light .footer,
+        body.light .visitor-count,
+        body.light .quote,
+        body.light .server-version {
+            color: #4a5568;
+        }
+        body.light .tutorial-tabs button {
+            background: #e5e7eb;
+            border-color: #d1d5db;
+            color: #4a5568;
+        }
+        body.light .tutorial-tabs button.active {
+            background: #f5a623;
+            color: #0b0e14;
+            border-color: #f5a623;
+        }
+        body.light .warning-box {
+            background: #fef3c7;
+            color: #92400e;
+            border-color: #f59e0b;
+        }
+        body.light .btn-apk {
+            color: #fff;
+        }
+        body.light .btn-apk.warning {
+            color: #fff;
+        }
+        body.light .btn-download {
+            color: #fff;
+        }
+        body.light .ip-copy .ip {
+            color: #0b0e14;
+        }
+        body.light .dev-section .dev-name span {
+            -webkit-text-fill-color: #f5a623;
+        }
+        body.light .dev-section .dev-contact a {
+            color: #4a5568;
+        }
+        body.light .dev-section .dev-contact a:hover {
+            color: #f5a623;
+        }
+        body.light .dev-section .dev-contact .wa {
+            color: #25d366;
+        }
+        body.light .dev-section .dev-contact .tg {
+            color: #0088cc;
+        }
+        body.light .toast {
+            background: #1a2a1f;
+            color: #fff;
+        }
+        body.light .form-group input,
+        body.light .form-group textarea,
+        body.light .feedback-section textarea {
+            background: #fff;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .form-group input:focus,
+        body.light .form-group textarea:focus,
+        body.light .feedback-section textarea:focus {
+            border-color: #f5a623;
+        }
+        body.light .rules-list li {
+            color: #1a1a2e;
+        }
+        body.light .rules-list li::before {
+            color: #f5a623;
+        }
+        body.light .faq-item .a {
+            color: #4a5568;
+        }
+        body.light .staff-item {
+            background: #e5e7eb;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .donation-info .method {
+            background: #e5e7eb;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .share-buttons .btn-share-sm {
+            background: #e5e7eb;
+            border-color: #d1d5db;
+            color: #4a5568;
+        }
+        body.light .share-buttons .btn-share-sm:hover {
+            border-color: #f5a623;
+            color: #f5a623;
+        }
+        body.light .card .label {
+            color: #4a5568;
+        }
+        body.light .card .value {
+            color: #1a1a2e;
+        }
+        body.light .feedback-section .title {
+            color: #f5a623;
+        }
+        body.light .dev-section .dev-title {
+            color: #f5a623;
+        }
+        body.light .popup-overlay {
+            background: rgba(0, 0, 0, 0.6);
+        }
+        body.light .popup-content {
+            background: #ffffff;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .popup-content .close {
+            color: #4a5568;
+        }
+        body.light .popup-content .close:hover {
+            color: #1a1a2e;
+        }
+        body.light .rating-stars span {
+            color: #d1d5db;
+        }
+        body.light .rating-stars span.active {
+            color: #f5a623;
+        }
+        body.light .nick-popup .popup-content {
+            background: #ffffff;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .nick-popup .popup-content .sub {
+            color: #4a5568;
+        }
+        body.light .nick-popup .popup-content input {
+            background: #fff;
+            border-color: #d1d5db;
+            color: #1a1a2e;
+        }
+        body.light .nick-popup .popup-content input:focus {
+            border-color: #f5a623;
+        }
+        body.light .nick-popup .popup-content .btn-primary {
+            color: #0b0e14;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        .container {
+            max-width: 520px;
+            width: 100%;
+            background: #141a24;
+            border-radius: 32px;
+            padding: 24px 20px;
+            border: 1px solid #2a3342;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+        }
+        .breadcrumb {
+            font-size: 12px;
+            color: #6f7e97;
+            margin-bottom: 12px;
+        }
+        .breadcrumb span {
+            color: #f5c542;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .header .title {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #f5c542, #e08e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .header .ip-info {
+            font-size: 12px;
+            color: #6f7e97;
+        }
+        .ip-copy {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #0f1620;
+            padding: 4px 12px 4px 14px;
+            border-radius: 30px;
+            border: 1px solid #2d3b50;
+            font-size: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #bcc9df;
+        }
+        .ip-copy:active {
+            transform: scale(0.96);
+        }
+        .ip-copy .ip {
+            color: #25d366;
+            font-weight: 600;
+        }
+        .dark-toggle {
+            background: #1f293b;
+            border: 1px solid #2d3a4e;
+            color: #bcc9df;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .dark-toggle:active {
+            transform: scale(0.96);
+        }
+        body.light .dark-toggle {
+            background: #e5e7eb;
+            border-color: #d1d5db;
+            color: #4a5568;
+        }
+        .server-status {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #1b2536;
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin: 12px 0 16px 0;
+            border: 1px solid #2d3b50;
+        }
+        .server-status .status {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .server-status .status .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #e74c3c;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+        .server-status .status .dot.online {
+            background: #25d366;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.6;
+                transform: scale(0.9);
+            }
+        }
+        .server-status .ping {
+            font-size: 13px;
+            color: #6f7e97;
+            margin-left: auto;
+        }
+        .server-version {
+            font-size: 11px;
+            color: #4a5568;
+            text-align: right;
+            margin-top: -8px;
+            margin-bottom: 12px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            border: none;
+            cursor: pointer;
+            flex: 1;
+            min-width: 80px;
+        }
+        .btn:active {
+            transform: scale(0.96);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #f5a623, #e08e0b);
+            color: #0b0e14;
+            box-shadow: 0 3px 0 #a06f15;
+        }
+        .btn-primary:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #a06f15;
+        }
+        .btn-copy {
+            background: #1a2a1f;
+            border: 1px solid #25d366;
+            color: #25d366;
+        }
+        .btn-ios {
+            background: #1a2633;
+            border: 1px solid #0088cc;
+            color: #0088cc;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #25d366, #1a8a4a);
+            color: #0b0e14;
+            box-shadow: 0 3px 0 #0f6a38;
+        }
+        .btn-download:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #0f6a38;
+        }
+        .btn-apk {
+            background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+            color: #fff;
+            box-shadow: 0 3px 0 #4c1d95;
+        }
+        .btn-apk:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #4c1d95;
+        }
+        .btn-apk.warning {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            box-shadow: 0 3px 0 #b45309;
+        }
+        .btn-share {
+            background: #1f293b;
+            border: 1px solid #2d3a4e;
+            color: #bcc9df;
+        }
+        .btn-share:hover {
+            border-color: #f5a623;
+            color: #f5a623;
+        }
+        .btn-group-join {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .btn-join {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            flex: 1;
+            min-width: 60px;
+        }
+        .btn-join:active {
+            transform: scale(0.96);
+        }
+        .btn-join.wa {
+            background: #1a2a1f;
+            border: 1px solid #25d366;
+            color: #25d366;
+        }
+        .btn-join.tg {
+            background: #1a2633;
+            border: 1px solid #0088cc;
+            color: #0088cc;
+        }
+        .tutorial-section {
+            margin-top: 14px;
+        }
+        .tutorial-tabs {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+        .tutorial-tabs button {
+            flex: 1;
+            padding: 8px;
+            border-radius: 30px;
+            border: 1px solid #2d3b50;
+            background: #1f293b;
+            color: #bcc9df;
+            font-weight: 600;
+            font-size: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .tutorial-tabs button.active {
+            border-color: #f5a623;
+            color: #f5a623;
+            background: #2a3342;
+        }
+        .tutorial-tabs button:active {
+            transform: scale(0.96);
+        }
+        .tutorial-content {
+            background: #0f1620;
+            border-radius: 14px;
+            padding: 14px 16px;
+            border: 1px solid #2d3b50;
+            display: none;
+        }
+        .tutorial-content.active {
+            display: block;
+        }
+        .tutorial-content .step {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: #bcc9df;
+            line-height: 1.5;
+        }
+        .tutorial-content .step .num {
+            background: #f5a623;
+            color: #0b0e14;
+            font-weight: 700;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 11px;
+        }
+        .tutorial-content .step .text strong {
+            color: #f5c542;
+        }
+        .tutorial-content .step .text .highlight {
+            color: #25d366;
+            font-weight: 600;
+        }
+        .feedback-section {
+            margin-top: 16px;
+            background: #1b2536;
+            border-radius: 16px;
+            padding: 16px 18px;
+            border: 1px solid #2d3b50;
+        }
+        .feedback-section .title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #f5c542;
+            margin-bottom: 8px;
+        }
+        .feedback-section textarea {
+            width: 100%;
+            background: #0f1620;
+            border: 1px solid #2d3b50;
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 14px;
+            font-size: 14px;
+            outline: none;
+            resize: vertical;
+            min-height: 70px;
+            transition: 0.2s;
+        }
+        .feedback-section textarea:focus {
+            border-color: #f5a623;
+        }
+        .feedback-section .btn-send {
+            margin-top: 8px;
+            padding: 10px;
+            background: linear-gradient(135deg, #f5a623, #e08e0b);
+            border: none;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #0b0e14;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.2s;
+            box-shadow: 0 3px 0 #a06f15;
+        }
+        .feedback-section .btn-send:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #a06f15;
+        }
+        .feedback-section .btn-send:disabled {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+        .feedback-thanks {
+            text-align: center;
+            font-size: 13px;
+            color: #25d366;
+            margin-top: 6px;
+            display: none;
+        }
+        .quote {
+            font-style: italic;
+            color: #6f7e97;
+            font-size: 13px;
+            text-align: center;
+            margin: 14px 0 4px 0;
+            padding: 10px;
+            border-top: 1px solid #1f2a39;
+        }
+        .quote span {
+            color: #f5c542;
+        }
+        .dev-section {
+            background: #1a1f2a;
+            border: 1px solid #2d3b50;
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin: 14px 0 6px 0;
+            text-align: center;
+        }
+        .dev-section .dev-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #f5c542;
+            margin-bottom: 6px;
+        }
+        .dev-section .dev-name {
+            font-size: 16px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+        .dev-section .dev-name span {
+            background: linear-gradient(135deg, #f5c542, #e08e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .dev-section .dev-contact {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 6px;
+            flex-wrap: wrap;
+        }
+        .dev-section .dev-contact a {
+            color: #bcc9df;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .dev-section .dev-contact a:hover {
+            color: #f5c542;
+        }
+        .dev-section .dev-contact .wa {
+            color: #25d366;
+        }
+        .dev-section .dev-contact .tg {
+            color: #0088cc;
+        }
+        .footer {
+            text-align: center;
+            font-size: 11px;
+            color: #6f7e97;
+            margin-top: 16px;
+            border-top: 1px solid #1f2a39;
+            padding-top: 14px;
+        }
+        .footer a {
+            color: #f5c542;
+            text-decoration: none;
+        }
+        .footer .group-link {
+            display: block;
+            margin-top: 4px;
+            font-size: 10px;
+            color: #4a5568;
+            word-break: break-all;
+        }
+        .footer .user-nick {
+            display: block;
+            margin-top: 2px;
+            font-size: 11px;
+            color: #25d366;
+        }
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1a2a1f;
+            border: 1px solid #25d366;
+            color: #bcc9df;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-size: 13px;
+            font-weight: 600;
+            display: none;
+            z-index: 999;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        .toast.show {
+            display: block;
+        }
+        .toast.error {
+            border-color: #e74c3c;
+        }
+        .visitor-count {
+            text-align: center;
+            font-size: 12px;
+            color: #6f7e97;
+            margin-top: 6px;
+        }
+        .visitor-count strong {
+            color: #f5c542;
+        }
+        .scroll-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #f5a623;
+            color: #0b0e14;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(245, 166, 35, 0.3);
+            transition: 0.3s;
+            opacity: 0;
+            transform: translateY(20px);
+            pointer-events: none;
+        }
+        .scroll-top.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        .scroll-top:active {
+            transform: scale(0.9);
+        }
+        .warning-box {
+            background: #2a1a1a;
+            border: 1px solid #f59e0b;
+            border-radius: 10px;
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            font-size: 11px;
+            color: #fcd34d;
+            text-align: center;
+        }
+        .card {
+            background: #1b2536;
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            border: 1px solid #2d3b50;
+            transition: 0.3s;
+        }
+        .card:hover {
+            border-color: #f5a623;
+        }
+        .card .label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #8d9bb5;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .card .value {
+            font-size: 13px;
+            font-weight: 500;
+            color: #bcc9df;
+            margin: 4px 0 10px 0;
+            word-break: break-all;
+        }
+        .staff-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 6px;
+        }
+        .staff-item {
+            background: #0f1620;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            border: 1px solid #2d3b50;
+            color: #bcc9df;
+        }
+        .staff-item .role {
+            color: #f5c542;
+            font-weight: 600;
+        }
+        .rules-list {
+            list-style: none;
+            padding: 0;
+        }
+        .rules-list li {
+            padding: 4px 0;
+            font-size: 13px;
+            color: #bcc9df;
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+        }
+        .rules-list li::before {
+            content: "•";
+            color: #f5c542;
+            font-weight: 700;
+        }
+        .faq-item {
+            margin-bottom: 10px;
+        }
+        .faq-item .q {
+            font-weight: 700;
+            color: #f5c542;
+            font-size: 13px;
+        }
+        .faq-item .a {
+            font-size: 13px;
+            color: #bcc9df;
+            margin-top: 2px;
+            padding-left: 12px;
+        }
+        .donation-info {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .donation-info .method {
+            background: #0f1620;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            border: 1px solid #2d3b50;
+            color: #bcc9df;
+        }
+        .donation-info .method strong {
+            color: #25d366;
+        }
+        .share-buttons {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .share-buttons .btn-share-sm {
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid #2d3b50;
+            background: #1f293b;
+            color: #bcc9df;
+            cursor: pointer;
+            transition: 0.2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .share-buttons .btn-share-sm:active {
+            transform: scale(0.96);
+        }
+        .share-buttons .btn-share-sm:hover {
+            border-color: #f5a623;
+            color: #f5a623;
+        }
+        .update-log {
+            font-size: 12px;
+            color: #6f7e97;
+            padding: 4px 0;
+            border-bottom: 1px solid #1f2a39;
+        }
+        .update-log:last-child {
+            border-bottom: none;
+        }
+        .update-log .version {
+            color: #f5c542;
+            font-weight: 700;
+        }
+        .update-log .date {
+            color: #4a5568;
+            font-size: 10px;
+        }
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 20px;
+            display: none;
+        }
+        .popup-overlay.active {
+            display: flex;
+        }
+        .popup-content {
+            max-width: 420px;
+            width: 100%;
+            background: #141a24;
+            border: 1px solid #2a3342;
+            border-radius: 24px;
+            padding: 24px;
+            position: relative;
+            animation: popupIn 0.3s ease forwards;
+        }
+        @keyframes popupIn {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        .popup-content .close {
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            font-size: 24px;
+            color: #8d9bb5;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+        .popup-content .close:hover {
+            color: #fff;
+        }
+        .popup-content .title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #f5c542;
+            margin-bottom: 8px;
+        }
+        .popup-content .body {
+            font-size: 14px;
+            color: #bcc9df;
+            line-height: 1.6;
+        }
+        .popup-content .btn-popup {
+            margin-top: 12px;
+            padding: 8px 24px;
+            background: linear-gradient(135deg, #f5a623, #e08e0b);
+            border: none;
+            border-radius: 30px;
+            font-weight: 700;
+            color: #0b0e14;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .popup-content .btn-popup:active {
+            transform: scale(0.96);
+        }
+        .rating-stars {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            font-size: 28px;
+            margin: 6px 0;
+        }
+        .rating-stars span {
+            cursor: pointer;
+            transition: 0.2s;
+            color: #4a5568;
+        }
+        .rating-stars span.active {
+            color: #f5c542;
+        }
+        .rating-stars span:hover {
+            transform: scale(1.1);
+        }
+        .download-counter {
+            text-align: center;
+            font-size: 13px;
+            color: #6f7e97;
+            margin: 6px 0;
+        }
+        .download-counter strong {
+            color: #f5c542;
+        }
+        .nick-popup .popup-content {
+            text-align: center;
+        }
+        .nick-popup .popup-content .sub {
+            font-size: 13px;
+            color: #8d9bb5;
+            margin-bottom: 12px;
+        }
+        .nick-popup .popup-content input {
+            width: 100%;
+            background: #0f1620;
+            border: 1px solid #2d3b50;
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 30px;
+            font-size: 15px;
+            outline: none;
+            margin-bottom: 12px;
+            transition: 0.2s;
+        }
+        .nick-popup .popup-content input:focus {
+            border-color: #f5a623;
+        }
+        .nick-popup .popup-content .btn-primary {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #f5a623, #e08e0b);
+            border: none;
+            border-radius: 40px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #0b0e14;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 4px 0 #a06f15;
+        }
+        .nick-popup .popup-content .btn-primary:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 #a06f15;
+        }
+        .nick-popup .popup-content .warning-text {
+            font-size: 12px;
+            color: #f59e0b;
+            margin-top: 6px;
+        }
+        @media (max-width:400px) {
+            .container {
+                padding: 16px 14px;
+            }
+            .btn {
+                font-size: 11px;
+                padding: 8px 10px;
+                min-width: 60px;
+            }
+            .tutorial-tabs button {
+                font-size: 11px;
+                padding: 6px;
+            }
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .header .ip-info {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- POPUP NICK GTPS (WAJIB ISI) -->
+    <div class="popup-overlay nick-popup active" id="nickPopup">
+        <div class="popup-content">
+            <div class="title">👤 Nick GTPS</div>
+            <div class="sub">Masukkan Nick GTPS Anda untuk melanjutkan</div>
+            <input type="text" id="nickInput" placeholder="Masukkan Nick GTPS..." />
+            <button class="btn-primary" id="saveNickBtn">✅ Lanjutkan</button>
+            <div class="warning-text">⚠️ Wajib diisi dengan nick asli Anda di game.</div>
+        </div>
+    </div>
+
+    <!-- POPUP ANNOUNCEMENT -->
+    <div class="popup-overlay" id="announcementPopup">
+        <div class="popup-content">
+            <button class="close" onclick="closeAnnouncement()">&times;</button>
+            <div class="title">📢 Pengumuman</div>
+            <div class="body" id="announcementBody">
+                🔥 Selamat datang di LEXUSPS!<br />
+                Server kami telah diperbarui ke <strong>v2.1</strong>.<br />
+                Nikmati fitur terbaru dan pengalaman bermain yang lebih stabil!<br /><br />
+                📌 Cek update log untuk informasi selengkapnya.
+            </div>
+            <button class="btn-popup" onclick="closeAnnouncement()">Oke, Saya Mengerti</button>
+        </div>
+    </div>
+
+    <div class="container" id="mainContainer">
+        <!-- BREADCRUMB -->
+        <div class="breadcrumb">🏠 Home &gt; GTPS &gt; <span>LEXUSPS</span></div>
+
+        <!-- HEADER -->
+        <div class="header">
+            <div class="title">LEXUSPS</div>
+            <div class="ip-info" style="display:flex;align-items:center;gap:8px;">
+                <span class="ip-copy" onclick="copyIP()">
+                    🌐 IP: <span class="ip">188.166.247.131</span> 📋
+                </span>
+                <button class="dark-toggle" onclick="toggleDark()">🌓</button>
+            </div>
+        </div>
+
+        <!-- SERVER STATUS -->
+        <div class="server-status">
+            <div class="status">
+                <span class="dot online" id="statusDot"></span>
+                <span id="statusText">ONLINE</span>
+            </div>
+            <div class="ping" id="pingText">PING: 32ms</div>
+        </div>
+        <div class="server-version">📌 v2.1 · Last update: 22/06/2025</div>
+
+        <!-- DOWNLOAD COUNTER -->
+        <div class="download-counter">
+            📥 Total Download Host: <strong id="downloadCount">0</strong> kali
+        </div>
+
+        <!-- BUTTONS UTAMA -->
+        <div class="btn-group">
+            <a href="https://www.mediafire.com/file/x9hufh1ab9umqj6/LexuraPS.txt/file" download="LexuraPS.txt" class="btn btn-download" onclick="countDownload()">
+                📥 Download Host
+            </a>
+            <button class="btn btn-copy" onclick="copyLink('powerTunnel')">🚀 Copy PowerTunnel</button>
+            <button class="btn btn-ios" onclick="copyLink('iosSurge')">🍏 Copy iOS (Surge)</button>
+        </div>
+
+        <!-- TOMBOL DOWNLOAD APK -->
+        <div class="btn-group">
+            <a href="https://www.mediafire.com/file/mgpw9ez3paqaary/PowerTunnel++1++(SFILE.MOBI).apk/file" target="_blank" class="btn btn-apk warning">
+                📲 PowerTunnel APK
+            </a>
+            <a href="https://www.apkmirror.com/apk/xfalcon/virtual-hosts/virtual-hosts-2-1-0-release/virtual-hosts-2-1-0-android-apk-download/" target="_blank" class="btn btn-apk">
+                📲 Virtual-Host APK
+            </a>
+        </div>
+        <div class="warning-box">
+            ⚠️ PowerTunnel APK terdeteksi oleh Google Safe Browsing. Download dengan risiko sendiri.
+        </div>
+
+        <!-- SHARE BUTTONS -->
+        <div class="card">
+            <div class="label">📤 Share Website</div>
+            <div class="share-buttons">
+                <button class="btn-share-sm" onclick="shareWA()">💬 WhatsApp</button>
+                <button class="btn-share-sm" onclick="shareTG()">✈️ Telegram</button>
+                <button class="btn-share-sm" onclick="shareTwitter()">🐦 Twitter</button>
+                <button class="btn-share-sm" onclick="copyLinkWebsite()">📋 Copy Link</button>
+            </div>
+        </div>
+
+        <!-- RATE US -->
+        <div class="card">
+            <div class="label">⭐ Rate LEXUSPS</div>
+            <div class="rating-stars" id="ratingStars">
+                <span data-value="1">☆</span>
+                <span data-value="2">☆</span>
+                <span data-value="3">☆</span>
+                <span data-value="4">☆</span>
+                <span data-value="5">☆</span>
+            </div>
+            <div style="text-align:center;font-size:13px;color:#6f7e97;" id="ratingText">Belum ada rating</div>
+        </div>
+
+        <!-- JOIN GROUP -->
+        <div class="btn-group-join">
+            <a href="https://chat.whatsapp.com/HdkLepgKdvq8Oz5N3ls1wM?s=cl&p=a&ilr=2" target="_blank" class="btn-join wa">
+                💬 Join WhatsApp
+            </a>
+            <a href="https://t.me/strikeinfinity" target="_blank" class="btn-join tg">
+                ✈️ Join Telegram
+            </a>
+        </div>
+
+        <!-- TUTORIAL -->
+        <div class="tutorial-section">
+            <div class="tutorial-tabs">
+                <button class="active" data-tab="android">📱 Android</button>
+                <button data-tab="windows">💻 Windows</button>
+                <button data-tab="ios">🍏 iOS</button>
+            </div>
+
+            <!-- ANDROID -->
+            <div class="tutorial-content active" id="android">
+                <div class="step">
+                    <span class="num">1</span>
+                    <span class="text">Download aplikasi <strong>PowerTunnel</strong> dari Play Store atau tombol APK di atas.</span>
+                </div>
+                <div class="step">
+                    <span class="num">2</span>
+                    <span class="text">Klik tombol <strong class="highlight">"Copy PowerTunnel"</strong> di atas.</span>
+                </div>
+                <div class="step">
+                    <span class="num">3</span>
+                    <span class="text">Buka PowerTunnel, klik ikon <strong>tiga garis</strong> → <strong>pengaturan host</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">4</span>
+                    <span class="text">Paste link, ubah <strong>"Host update period"</strong> menjadi <strong>"on start"</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">5</span>
+                    <span class="text">Buka <strong>Growtopia</strong> dan login ke <strong>LEXUSPS</strong>.</span>
+                </div>
+            </div>
+
+            <!-- WINDOWS -->
+            <div class="tutorial-content" id="windows">
+                <div class="step">
+                    <span class="num">1</span>
+                    <span class="text">Tekan <strong>Win + R</strong> → ketik <strong>C:\Windows\System32\drivers\etc</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">2</span>
+                    <span class="text">Cari file <strong>"hosts"</strong>, buka dengan Notepad.</span>
+                </div>
+                <div class="step">
+                    <span class="num">3</span>
+                    <span class="text">Klik tombol <strong class="highlight">"Download Host"</strong> di atas untuk download file.</span>
+                </div>
+                <div class="step">
+                    <span class="num">4</span>
+                    <span class="text">Buka file, salin IP-nya, tambahkan ke file hosts.</span>
+                </div>
+                <div class="step">
+                    <span class="num">5</span>
+                    <span class="text">Simpan, lalu buka <strong>Growtopia</strong> dan login ke <strong>LEXUSPS</strong>.</span>
+                </div>
+            </div>
+
+            <!-- iOS -->
+            <div class="tutorial-content" id="ios">
+                <div class="step">
+                    <span class="num">1</span>
+                    <span class="text">Download aplikasi <strong>"Surge 5"</strong> dari App Store.</span>
+                </div>
+                <div class="step">
+                    <span class="num">2</span>
+                    <span class="text">Buka, tekan <strong>"Default.conf"</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">3</span>
+                    <span class="text">Klik <strong>"IMPORT"</strong> → <strong>"Download Profile from URL"</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">4</span>
+                    <span class="text">Paste link <strong>iOS (Surge)</strong> yang sudah disalin.</span>
+                </div>
+                <div class="step">
+                    <span class="num">5</span>
+                    <span class="text">Tekan <strong>"SETUP"</strong> → setujui → <strong>"Allow"</strong>.</span>
+                </div>
+                <div class="step">
+                    <span class="num">6</span>
+                    <span class="text">Buka <strong>Growtopia</strong> dan login ke <strong>LEXUSPS</strong>.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SERVER INFO -->
+        <div class="card">
+            <div class="label">🌐 Tentang LEXUSPS</div>
+            <div style="font-size:13px;color:#bcc9df;line-height:1.6;">
+                LEXUSPS adalah <strong>Growtopia Private Server</strong> yang menyediakan pengalaman bermain terbaik dengan fitur lengkap dan komunitas yang solid. Server kami aktif 24/7 dengan dukungan penuh untuk semua platform.
+                <br /><br />
+                <strong>✨ Keunggulan:</strong><br />
+                • Server Stabil & Anti-Lag<br />
+                • Fitur Lengkap<br />
+                • Komunitas Ramah<br />
+                • Update Berkala<br />
+                • Support 3 Platform (Android/Windows/iOS)
+            </div>
+        </div>
+
+        <!-- RULES -->
+        <div class="card">
+            <div class="label">📜 Rules LEXUSPS</div>
+            <ul class="rules-list">
+                <li>Dilarang menggunakan cheat / hack / mod ilegal</li>
+                <li>Dilarang spam, toxic, dan bullying sesama player</li>
+                <li>Dilarang menjual item tidak sesuai harga (overprice / underprice)</li>
+                <li>Dilarang menggunakan bug/exploit untuk keuntungan pribadi</li>
+                <li>Dilarang melakukan DDoS atau serangan ke server</li>
+                <li>Dilarang membuat akun ganda (multi-account) tanpa izin</li>
+                <li>Dilarang menyebarkan link phising atau virus</li>
+                <li>Wajib menghormati staff dan player lain</li>
+                <li>Wajib mengikuti instruksi dari admin/moderator</li>
+            </ul>
+        </div>
+
+        <!-- STAFF -->
+        <div class="card">
+            <div class="label">👨‍💼 Staff LEXUSPS</div>
+            <div class="staff-list">
+                <span class="staff-item"><span class="role">👑 Owner</span> Strike</span>
+                <span class="staff-item"><span class="role">🛡️ Admin</span> Exa</span>
+                <span class="staff-item"><span class="role">💻 Developer</span> Strike</span>
+                <span class="staff-item"><span class="role">👮 Moderator</span> -</span>
+                <span class="staff-item"><span class="role">🎨 Designer</span> -</span>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="card">
+            <div class="label">❓ FAQ</div>
+            <div class="faq-item">
+                <div class="q">Bagaimana cara login ke LEXUSPS?</div>
+                <div class="a">Ikuti tutorial di atas sesuai platform Anda (Android/Windows/iOS).</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">Apakah LEXUSPS gratis?</div>
+                <div class="a">Ya, LEXUSPS 100% gratis untuk semua player.</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">Apa yang harus dilakukan jika error?</div>
+                <div class="a">Hubungi staff atau kirim feedback di form di bawah.</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">Apakah bisa request fitur?</div>
+                <div class="a">Bisa, kirim melalui form feedback atau chat admin.</div>
+            </div>
+        </div>
+
+        <!-- DONATION -->
+        <div class="card">
+            <div class="label">💖 Donasi untuk Server</div>
+            <div style="font-size:13px;color:#bcc9df;margin-bottom:6px;">
+                Support server agar tetap aktif dan berkembang:
+            </div>
+            <div class="donation-info">
+                <span class="method">💳 <strong>DANA</strong> 085825343266</span>
+                <span class="method">📱 <strong>QRIS</strong> Chat admin</span>
+                <span class="method">🌐 <strong>Saweria</strong> Coming Soon</span>
+            </div>
+        </div>
+
+        <!-- UPDATE LOG -->
+        <div class="card">
+            <div class="label">📋 Update Log</div>
+            <div class="update-log"><span class="version">v2.1</span> - <span class="date">22/06/2025</span> Update Rules & Tambahan Fitur</div>
+            <div class="update-log"><span class="version">v2.0</span> - <span class="date">20/06/2025</span> Rilis Website LEXUSPS</div>
+            <div class="update-log"><span class="version">v1.0</span> - <span class="date">15/06/2025</span> Server Launch</div>
+        </div>
+
+        <!-- FEEDBACK -->
+        <div class="feedback-section">
+            <div class="title">💬 Kirim Feedback / Report Bug</div>
+            <textarea id="feedbackInput" placeholder="Tulis pesan, saran, atau laporan bug..."></textarea>
+            <button class="btn-send" id="sendFeedbackBtn">📨 Kirim</button>
+            <div class="feedback-thanks" id="feedbackThanks">✅ Terima kasih! Feedback Anda sangat berarti.</div>
+        </div>
+
+        <!-- QUOTE -->
+        <div class="quote">
+            "✨ <span>Bermainlah dengan sportif, karena setiap langkahmu adalah bagian dari cerita besar di dunia ini.</span> ✨"
+        </div>
+
+        <!-- DEVELOPER -->
+        <div class="dev-section">
+            <div class="dev-title">👨‍💻 DEVELOPER</div>
+            <div class="dev-name"><span>STRIKE</span></div>
+            <div class="dev-contact">
+                <a href="https://wa.me/6285825343266" target="_blank" class="wa">💬 WhatsApp</a>
+                <a href="https://t.me/strikeinfinity" target="_blank" class="tg">✈️ Telegram</a>
+            </div>
+        </div>
+
+        <!-- VISITOR COUNT -->
+        <div class="visitor-count">
+            👥 Pengunjung: <strong id="visitorCount">0</strong>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            LEXUSPS · 2025 · Powered by gtpshost.com
+            <span class="group-link">💬 Grup WA: https://chat.whatsapp.com/HdkLepgKdvq8Oz5N3ls1wM?s=cl&p=a&ilr=2</span>
+            <span class="user-nick" id="userNickDisplay">👤 Nick: -</span>
+            <br />
+            <a href="admin.html">📋 Admin Dashboard</a> ·
+            <a href="#" onclick="showTerms()">📜 Terms</a> ·
+            <a href="#" onclick="showPrivacy()">🔒 Privacy</a>
+        </div>
+    </div>
+
+    <!-- SCROLL TOP BUTTON -->
+    <button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆</button>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">✅ Disalin!</div>
+
+    <script>
+        // ===== NICK GTPS POPUP =====
+        const nickPopup = document.getElementById('nickPopup');
+        const nickInput = document.getElementById('nickInput');
+        const saveNickBtn = document.getElementById('saveNickBtn');
+        const userNickDisplay = document.getElementById('userNickDisplay');
+
+        function checkNick() {
+            const savedNick = localStorage.getItem('lexusps_user_nick');
+            if (savedNick) {
+                nickPopup.classList.remove('active');
+                userNickDisplay.textContent = '👤 Nick: ' + savedNick;
+                return true;
+            } else {
+                nickPopup.classList.add('active');
+                return false;
+            }
+        }
+
+        saveNickBtn.addEventListener('click', function() {
+            const nick = nickInput.value.trim();
+            if (!nick) {
+                showToast('❌ Nick tidak boleh kosong!', true);
+                return;
+            }
+            localStorage.setItem('lexusps_user_nick', nick);
+            checkNick();
+            showToast('✅ Nick ' + nick + ' berhasil disimpan!');
+        });
+
+        nickInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                saveNickBtn.click();
+            }
+        });
+
+        // ===== SERVER STATUS =====
+        const statusDot = document.getElementById('statusDot');
+        const statusText = document.getElementById('statusText');
+        const pingText = document.getElementById('pingText');
+
+        function checkStatus() {
+            statusDot.className = 'dot online';
+            statusText.textContent = 'ONLINE';
+            statusText.style.color = '#25d366';
+            pingText.textContent = 'PING: 32ms';
+        }
+        checkStatus();
+
+        // ===== TABS TUTORIAL =====
+        document.querySelectorAll('.tutorial-tabs button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.tutorial-tabs button').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const tab = this.dataset.tab;
+                document.querySelectorAll('.tutorial-content').forEach(c => c.classList.remove('active'));
+                document.getElementById(tab).classList.add('active');
+            });
+        });
+
+        // ===== DARK MODE =====
+        function toggleDark() {
+            document.body.classList.toggle('light');
+            localStorage.setItem('lexusps_theme', document.body.classList.contains('light') ? 'light' : 'dark');
+        }
+
+        (function loadTheme() {
+            const theme = localStorage.getItem('lexusps_theme');
+            if (theme === 'light') {
+                document.body.classList.add('light');
+            }
+        })();
+
+        // ===== ANNOUNCEMENT POPUP =====
+        (function showAnnouncement() {
+            const shown = localStorage.getItem('lexusps_announcement_shown');
+            if (!shown && checkNick()) {
+                document.getElementById('announcementPopup').classList.add('active');
+                localStorage.setItem('lexusps_announcement_shown', 'true');
+            }
+        })();
+
+        function closeAnnouncement() {
+            document.getElementById('announcementPopup').classList.remove('active');
+        }
+
+        // ===== TERMS & PRIVACY =====
+        function showTerms() {
+            alert('📜 Terms & Conditions LEXUSPS\n\n1. Semua data pengguna dilindungi.\n2. Dilarang menyalahgunakan server.\n3. Admin berhak mengambil tindakan jika diperlukan.\n4. Semua keputusan admin bersifat mutlak.\n\nTerima kasih telah bermain di LEXUSPS!');
+        }
+
+        function showPrivacy() {
+            alert('🔒 Privacy Policy LEXUSPS\n\n1. Data pribadi tidak akan disebarluaskan.\n2. Feedback yang diberikan hanya digunakan untuk perbaikan server.\n3. Kami tidak menjual data pengguna ke pihak ketiga.\n4. Data hanya digunakan untuk keperluan internal server.\n\nKeamanan data adalah prioritas kami.');
+        }
+
+        // ===== RATING =====
+        document.querySelectorAll('#ratingStars span').forEach(star => {
+            star.addEventListener('click', function() {
+                const val = parseInt(this.dataset.value);
+                document.querySelectorAll('#ratingStars span').forEach(s => {
+                    s.classList.toggle('active', parseInt(s.dataset.value) <= val);
+                    s.textContent = parseInt(s.dataset.value) <= val ? '★' : '☆';
+                });
+                localStorage.setItem('lexusps_rating', val);
+                document.getElementById('ratingText').textContent = '⭐ Rating Anda: ' + val + ' / 5';
+                showToast('✅ Rating ' + val + ' bintang! Terima kasih.');
+            });
+        });
+
+        (function loadRating() {
+            const rating = localStorage.getItem('lexusps_rating');
+            if (rating) {
+                const val = parseInt(rating);
+                document.querySelectorAll('#ratingStars span').forEach(s => {
+                    s.classList.toggle('active', parseInt(s.dataset.value) <= val);
+                    s.textContent = parseInt(s.dataset.value) <= val ? '★' : '☆';
+                });
+                document.getElementById('ratingText').textContent = '⭐ Rating Anda: ' + val + ' / 5';
+            }
+        })();
+
+        // ===== DOWNLOAD COUNTER =====
+        function countDownload() {
+            let count = parseInt(localStorage.getItem('lexusps_download_count') || '0');
+            count++;
+            localStorage.setItem('lexusps_download_count', count.toString());
+            document.getElementById('downloadCount').textContent = count;
+        }
+
+        (function loadDownloadCount() {
+            const count = parseInt(localStorage.getItem('lexusps_download_count') || '0');
+            document.getElementById('downloadCount').textContent = count;
+        })();
+
+        // ===== COPY FUNCTIONS =====
+        function copyLink(type) {
+            let text = '';
+            if (type === 'powerTunnel') text = 'https://gtpshost.com/raw/LEXUSPS';
+            else if (type === 'iosSurge') text = 'https://gtpshost.com/ios/LEXUSPS';
+            copyToClipboard(text);
+        }
+
+        function copyIP() {
+            copyToClipboard('188.166.247.131');
+        }
+
+        function copyLinkWebsite() {
+            copyToClipboard(window.location.href);
+        }
+
+        function copyToClipboard(text) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showToast('✅ Disalin!');
+                }).catch(() => {
+                    fallbackCopy(text);
+                });
+            } else {
+                fallbackCopy(text);
+            }
+        }
+
+        function fallbackCopy(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('✅ Disalin!');
+            } catch (e) {
+                showToast('❌ Gagal menyalin', true);
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // ===== SHARE FUNCTIONS =====
+        function shareWA() {
+            const url = encodeURIComponent(window.location.href);
+            window.open(`https://api.whatsapp.com/send?text=🔥 LEXUSPS - Growtopia Private Server%0A%0A📥 Download Host: ${url}`, '_blank');
+        }
+
+        function shareTG() {
+            const url = encodeURIComponent(window.location.href);
+            window.open(`https://t.me/share/url?url=${url}&text=🔥 LEXUSPS - Growtopia Private Server`, '_blank');
+        }
+
+        function shareTwitter() {
+            const url = encodeURIComponent(window.location.href);
+            window.open(`https://twitter.com/intent/tweet?text=🔥 LEXUSPS - Growtopia Private Server%0A%0A📥 Download Host: ${url}`, '_blank');
+        }
+
+        // ===== TOAST =====
+        function showToast(msg, isError = false) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.className = 'toast show';
+            if (isError) toast.classList.add('error');
+            setTimeout(() => {
+                toast.classList.remove('show');
+                toast.classList.remove('error');
+            }, 2500);
+        }
+
+        // ===== FEEDBACK =====
+        document.getElementById('sendFeedbackBtn').addEventListener('click', function() {
+            const input = document.getElementById('feedbackInput');
+            const msg = input.value.trim();
+            if (!msg) {
+                showToast('❌ Tulis pesan terlebih dahulu!', true);
+                return;
+            }
+
+            const nick = localStorage.getItem('lexusps_user_nick') || 'Tidak diketahui';
+
+            const feedback = {
+                id: Date.now(),
+                message: msg,
+                nick: nick,
+                date: new Date().toLocaleString('id-ID'),
+                timestamp: Date.now()
+            };
+
+            let feedbacks = JSON.parse(localStorage.getItem('lexusps_feedbacks') || '[]');
+            feedbacks.push(feedback);
+            localStorage.setItem('lexusps_feedbacks', JSON.stringify(feedbacks));
+
+            // Simpan user ke daftar users
+            let users = JSON.parse(localStorage.getItem('lexusps_users') || '[]');
+            if (!users.find(u => u.name === nick)) {
+                users.push({ name: nick, wa: '-', date: new Date().toLocaleString('id-ID') });
+                localStorage.setItem('lexusps_users', JSON.stringify(users));
+            }
+
+            input.value = '';
+            document.getElementById('feedbackThanks').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('feedbackThanks').style.display = 'none';
+            }, 4000);
+            showToast('✅ Feedback terkirim! Terima kasih.');
+        });
+
+        // ===== VISITOR COUNT =====
+        function updateVisitorCount() {
+            let count = parseInt(localStorage.getItem('lexusps_visitor') || '0');
+            const today = new Date().toDateString();
+            const lastVisit = localStorage.getItem('lexusps_last_visit') || '';
+
+            if (lastVisit !== today) {
+                count++;
+                localStorage.setItem('lexusps_visitor', count.toString());
+                localStorage.setItem('lexusps_last_visit', today);
+            }
+            document.getElementById('visitorCount').textContent = count;
+        }
+        updateVisitorCount();
+
+        // ===== SCROLL TOP BUTTON =====
+        window.addEventListener('scroll', function() {
+            const btn = document.getElementById('scrollTopBtn');
+            if (window.scrollY > 300) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        });
+
+        // ===== INIT =====
+        checkNick();
+    </script>
+</body>
+</html>
